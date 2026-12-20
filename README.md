@@ -82,3 +82,7 @@ skill-multipliers:
   по коду и на сервере без игрока (см. `stage2_live_test_results.md`).
 - `magic`, `trading`, `building` из списка идей не реализованы: под них нет ванильных механик,
   а бафы-пустышки не выдаём.
+
+## Лицензия
+
+MIT — см. [LICENSE](LICENSE).
