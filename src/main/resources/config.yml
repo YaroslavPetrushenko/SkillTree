@@ -1,0 +1,70 @@
+# SkillTree — конфиг сервера
+# Сложность прокачки = сколько XP навыка нужно на одно очко.
+# Чем больше xp-per-point, тем медленнее игрок качает уровни.
+
+points:
+  # Сколько XP в одном навыке нужно на 1 очко прокачки
+  xp-per-point: 500
+  # Сколько очков стоит один уровень навыка
+  cost-per-level: 1
+  # Максимальный уровень любого навыка
+  max-level: 5
+
+# Награда XP за действия (до умножения на множитель навыка)
+xp:
+  kill-mob: 10
+  break-block: 2
+  break-log: 2
+  harvest-crop: 3
+  catch-fish: 20
+  craft-item: 5
+  # Множитель всей экономики XP: 0.5 — сервер в два раза дольше качает, 2.0 — быстрее
+  global-multiplier: 1.0
+  # Минимум тиков между начислениями (зарезервировано под антифарм)
+  cooldown-ticks: 0
+
+# Множители XP по навыкам (можно балансировать каждый навык отдельно)
+skill-multipliers:
+  fighting: 1.0
+  swordsmanship: 1.0
+  archery: 1.0
+  defense: 1.0
+  mining: 1.0
+  woodcutting: 1.0
+  fishing: 1.0
+  foraging: 1.0
+  animal_husbandry: 1.0
+  farming: 1.0
+  crafting: 1.0
+  repair: 1.0
+  alchemy: 1.0
+  fuel_efficiency: 1.0
+  speed: 1.0
+  healing: 1.0
+  jump: 1.0
+  exploration: 1.0
+  taming: 1.0
+  mining_speed: 1.0
+
+# Реальные бафы. Отключённый баф не выдаётся, но уровни навыка сохраняются.
+buffs:
+  max-health: true        # +2 HP (1 сердце) за уровень защиты
+  attack-damage: true     # +1 урон за уровень боя
+  sword-damage: true      # +5% урона мечом за уровень
+  haste: true             # +скорость копания
+  speed: true             # +скорость бега
+  jump: true              # +прыжок
+  regeneration: true      # регенерация
+  arrow-damage: true      # +урон стрел
+  fall-reduction: true    # -урон от падения
+  extra-log: true         # шанс двойного бревна
+  extra-ore: true         # шанс двойной руды
+  extra-crop: true        # шанс двойного урожая
+  extra-fish: true        # шанс двойного улова
+  extra-craft: true       # шанс двойного крафта
+  extra-plant: true       # шанс двойного растения
+  extra-wool: true        # шанс двойной шерсти
+  extra-mob-drop: true    # шанс двойного дропа с моба
+  durability-save: true   # -износ инструмента
+  potion-save: true       # шанс сохранить зелье
+  fuel-efficiency: true   # дольше горит топливо

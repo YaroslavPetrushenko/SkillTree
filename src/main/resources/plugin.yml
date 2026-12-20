@@ -1,0 +1,18 @@
+name: SkillTree
+version: '${version}'
+main: com.skilltree.SkillTreePlugin
+api-version: '1.21'
+authors: [MinecraftMods team]
+description: Дерево навыков с реальными бафами и настраиваемой сложностью получения очков
+commands:
+  skilltree:
+    description: Дерево навыков
+    aliases: [skills, st]
+    usage: /skilltree [reload|give|reset|info]
+permissions:
+  skilltree.use:
+    description: Открывать дерево навыков
+    default: true
+  skilltree.admin:
+    description: Перезагрузка конфига, выдача очков, сброс
+    default: op
